@@ -88,7 +88,7 @@ def generate():
     top_text = request.form.get("top", "")
     bottom_text = request.form.get("bottom", "")
 
-    # 2. Obdelava (zaenkrat samo odpremo in shranimo nazaj)
+    # 2. Obdelava
     img = Image.open(uploaded)
     img = img.convert("RGB")
 
