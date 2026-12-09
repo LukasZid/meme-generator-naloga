@@ -91,9 +91,6 @@ def generate():
     # 2. Obdelava
     img = Image.open(uploaded)
     img = img.convert("RGB")
-
-    img = Image.open(uploaded)
-    img = img.convert("RGB")
     img = draw_meme_text(img, top_text, bottom_text)
 
     # 3. Vrnitev
